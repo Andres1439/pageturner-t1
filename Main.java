@@ -5,7 +5,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-        System.out.println("*** SISTEMA PAGETURNER ***\n");
+        System.out.println("************ SISTEMA PAGETURNER ************\n");
 
         Libro libro1 = new Libro(1, "Introduccion a Java", "Deitel", "978-0-13-468599-1", 85.00, 3);
         Libro libro2 = new Libro(2, "Estructuras de Datos", "Cormen", "978-0-26-204630-5", 120.00, 0);
